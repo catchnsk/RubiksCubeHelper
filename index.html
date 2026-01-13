@@ -1,68 +1,16 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kid Cube Helper</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="libs/cube.min.js"></script>
-  <script src="https://cdn.jsdelivr.net/npm/cubejs@2.3.0/lib/cube.min.js"></script>
-</head>
-<body>
-  <header class="top">
-    <div class="title">
-      <h1>Rubik's Cube Buddy</h1>
-      <p>Kids can tap colors on a 3D cube and get gentle, step-by-step moves to solve it.</p>
-    </div>
-    <div class="status-chip" id="orientationNote">
-      Front = Green · Right = Red · Up = White
-    </div>
-  </header>
-
-  <main class="layout">
-    <section class="scene-card">
-      <div id="scene"></div>
-      <p class="hint">Drag to rotate the cube. Scroll or pinch to zoom.</p>
-    </section>
-
-    <section class="controls">
-      <div class="card">
-        <h2>1) Pick a color</h2>
-        <div class="palette" id="palette"></div>
-        <div class="selected" id="selectedSwatch">Selected: White</div>
-      </div>
-
-      <div class="card">
-        <h2>2) Paint the cube</h2>
-        <p class="hint">Tap a sticker to paint it. Center squares stay locked to match a real cube.</p>
-        <div class="buttons">
-          <button id="solvedBtn" class="ghost">Reset to solved</button>
-          <button id="clearBtn" class="ghost">Clear all</button>
-        </div>
-      </div>
-
-      <div class="card">
-        <h2>3) Get moves</h2>
-        <p class="hint">When every color has 9 stickers, press solve.</p>
-        <button id="solveBtn" class="primary">Show my steps</button>
-        <div id="message" class="message"></div>
-      </div>
-
-      <div class="card">
-        <h2>Step-by-step guide</h2>
-        <ol id="steps" class="steps"></ol>
-      </div>
-
-      <div class="card soft">
-        <h2>Kid tips</h2>
-        <ul>
-          <li>Keep the white face on top and the green face toward you.</li>
-          <li>Use both hands and go slowly. Each move is just a quarter turn.</li>
-          <li>Need a redo? Press “Reset to solved” to start over.</li>
-        </ul>
-      </div>
-    </section>
-  </main>
-  <script type="module" src="app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kids Rubik&#39;s Cube Interactive Solver</title>
+    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
 </html>
