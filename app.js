@@ -1,8 +1,7 @@
+import * as THREE from './libs/three.module.js';
+import { OrbitControls } from './libs/OrbitControls.js';
+
 (() => {
-  if (!window.THREE) {
-    alert('Three.js did not load. Check your internet connection and refresh.');
-    return;
-  }
   const COLOR_HEX = {
     white: '#f8f9fb',
     yellow: '#ffd60a',
@@ -86,11 +85,7 @@
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.8));
     container.appendChild(renderer.domElement);
 
-    if (!THREE.OrbitControls) {
-      setMessage('OrbitControls failed to load. Check your internet and refresh.');
-      return;
-    }
-    controls = new THREE.OrbitControls(camera, renderer.domElement);
+    controls = new OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true;
     controls.dampingFactor = 0.08;
     controls.enablePan = false;
@@ -265,7 +260,7 @@
     if (!state) return;
 
     if (!window.cubejs || !cubejs.solve) {
-      setMessage('Solver library did not load. Check your internet connection.');
+      setMessage('Solver library did not load. Stay online or add libs/cube.min.js.');
       return;
     }
 
